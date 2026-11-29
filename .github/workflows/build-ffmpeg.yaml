@@ -74,7 +74,7 @@ jobs:
           persist-credentials: false
           
       - name: Install APT dependencies
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: ragel cvs yasm pax nasm gperf autogen autoconf-archive
           
